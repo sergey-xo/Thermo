@@ -1,0 +1,25 @@
+1 ICON "assets/thermo.ico"
+1 24 "assets/thermo.manifest"
+1 VERSIONINFO
+FILEVERSION 1,0,1,0
+PRODUCTVERSION 1,0,1,0
+FILETYPE 1
+FILEOS 0x40004
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904B0"
+  BEGIN
+   VALUE "FileDescription", "Thermo Desktop Widget\0"
+   VALUE "FileVersion", "1.0.1.0\0"
+   VALUE "InternalName", "Thermo\0"
+   VALUE "OriginalFilename", "Thermo.exe\0"
+   VALUE "ProductName", "Thermo\0"
+   VALUE "ProductVersion", "1.0.1.0\0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x409, 1200
+ END
+END

@@ -1,0 +1,41 @@
+PawnIO.Modules 0.2.2 | GNU LGPL 2.1 or later
+Copyright (C) namazso, Steve-Tech and contributors.
+Author and year for each module are in the original file headers.
+Headers in include/ carry their own 0BSD notices.
+
+The unmodified LibreHardwareMonitorLib.dll embeds the following signed
+modules. Every embedded file was compared byte for byte with release_0_2_2.zip.
+The upstream resource README still mentions 0.1.6. Use 0.2.2 for this build.
+https://github.com/namazso/PawnIO.Modules/releases/tag/0.2.2
+https://github.com/namazso/PawnIO.Modules/tree/e12a858d952461ee2e919897cacbff7f905fe370
+
+File  SHA-256
+AMDFamily0F.bin  1788550c02100ad6bbc91604399ed6e055058ea0f6c0c828c02d9b01a09ad27f
+AMDFamily10.bin  79be1396621aa44eb149c5dc6d1bab4519b9cfa49a32af5e022cb9f9ca887658
+AMDFamily17.bin  099dc01d6db97ea997fec4a461e191cc64b9d7ce47c9d2153c451c56c2adcf50
+IntelMSR.bin  ed41a0d0de082f4668a9caccb9681ebbad97a8ed3452c41918dda1eb454b77a9
+IsaBridgeEC.bin  7218c633384bd019cce09e8df91f74996f980765ac44dde0f22b0b5318c20f03
+LpcACPIEC.bin  c38fd116e7aff4d1fdb0a494e296be0a6708e5a22fc72f14587442fb7f8f7906
+LpcCrOSEC.bin  277ed6ce6b5f647d5dae9b06c83ed39e904974b06f95598d49f4737237974776
+LpcIO.bin  3dcf8b2bc80ff642d97c4608511a818642b5bf315ff53df3df393d043e71d101
+RyzenSMU.bin  0cf0fe1296c5c38f4bee0f96352b35f14d32ab97cb58fd17600646d98507d8aa
+SmbusI801.bin  76b082a144027244fe7bbf3ca0e987e7dfa279aa87e0ccc2a6a918e10e2038e1
+SmbusNCT6793.bin  385bd1b229faa44aefe2eb1f938ac629f6d897f1a4931dab5341b18b3bd432c1
+SmbusPIIX4.bin  3f8b44c93eb030d59fb68c6fdc6857c61313eab2b6aa0ed64595396d71bf3ea3
+
+The corresponding module source, include files, COPYING and original build
+instructions (.github/workflows/ci.yml) are in sources/PawnIO.Modules-0.2.2.zip.
+The external Pawn compiler packages are available from the source URL above.
+No compiler RPM or driver installer is redistributed here.
+For each module the upstream compiler invocation uses these options:
+    pawncc file.p '-iinclude' '-C64' '-;+' '-(+' '-p'
+
+The host library project with the original resource files is provided in
+sources/LibreHardwareMonitorLib-0.9.6.zip. Its upstream notices are unchanged.
+Replace the resource files in LibreHardwareMonitorLib/Resources/PawnIo,
+build the net472 library with its matching dependencies and substitute the
+compatible DLL in sensors/ (bridge/lib/ in a source checkout). The host does
+not enforce a Thermo-specific signature or prohibit reverse engineering for
+debugging such changes. The separate PawnIO driver can impose signature
+requirements on modules. Compiling a module does not sign it.
+The full module license is in LGPL-2.1.txt. There is no warranty.

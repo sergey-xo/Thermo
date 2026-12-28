@@ -1,0 +1,8 @@
+BEGIN
+D	gpu	adapter	Проверка GPU	GPU
+T	1	GPU Hot Spot	79.6
+T	2	GPU Memory Junction	83
+D	nvme	disk/a	Example	NVMe C:
+T	1	Critical Temperature	97
+T	win/0	Windows Storage #0	48
+END

@@ -1,0 +1,2 @@
+# The drawing API includes alignment, size, colour, weight and clipping.
+too-many-arguments-threshold = 9

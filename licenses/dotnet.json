@@ -1,0 +1,354 @@
+[
+  {
+    "file": "BlackSharp.Core.dll",
+    "version": "1.0.7",
+    "sha256": "cafb93afcc8d8a367e21f619673d05c06887d8964867fed1371f02ded1cd3e23",
+    "copyright": "Florian K.",
+    "license": "MPL-2.0",
+    "source": "https://github.com/Blacktempel/BlackSharp/tree/c70b735c6cec123ee8a046ac4a0bc6c606f52cf0",
+    "notices": [
+      "MPL-2.0.txt",
+      "BlackSharp-LICENSE.txt"
+    ]
+  },
+  {
+    "file": "DiskInfoToolkit.dll",
+    "version": "1.1.2",
+    "sha256": "1acbf51b3c10c51c986cf43021680d34a2e38d9a5ba652bcfa9a1b5f7fc09800",
+    "copyright": "Florian K.",
+    "license": "MPL-2.0",
+    "source": "https://github.com/Blacktempel/DiskInfoToolkit/tree/25319eae5781e75bcf141e844ceab2afe94d40ea",
+    "notices": [
+      "Toolkit-MPL-2.0.txt",
+      "DiskInfoToolkit-NOTICES.txt",
+      "Device-IDs.txt"
+    ]
+  },
+  {
+    "file": "HidSharp.dll",
+    "version": "2.6.4",
+    "sha256": "d86690efde30ea9179f669320f39148853793b743a98b531afeaf30598e22f54",
+    "copyright": "Copyright © 2010-2025 James F. Bellinger <http://software.seekye.com/hidsharp>",
+    "package": "https://www.nuget.org/packages/HidSharp/2.6.4",
+    "nuget_paths": [
+      "lib/net35/HidSharp.dll"
+    ],
+    "license": "Apache-2.0",
+    "notices": [
+      "HidSharp.txt"
+    ]
+  },
+  {
+    "file": "LibreHardwareMonitorLib.dll",
+    "version": "0.9.6",
+    "sha256": "6ebc194316536ba61af5be24508ad9fcbb2ecc685e716c12e787c79530f66bf0",
+    "copyright": "LibreHardwareMonitor",
+    "license": "MPL-2.0",
+    "source": "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/tree/3d331e3370efb858411f19511373eff65a218701",
+    "notices": [
+      "MPL-2.0.txt",
+      "THIRD-PARTY-NOTICES.txt",
+      "sources/LibreHardwareMonitorLib-0.9.6.zip",
+      "sources/PawnIO.Modules-0.2.2.zip",
+      "PawnIO.Modules.txt",
+      "LGPL-2.1.txt"
+    ]
+  },
+  {
+    "file": "Microsoft.Bcl.AsyncInterfaces.dll",
+    "version": "10.0.3",
+    "sha256": "bda069b17261a50f36b3a79a88b0243d7b9f6508725598adf88d42471977720e",
+    "copyright": "© Microsoft Corporation. All rights reserved.",
+    "package": "https://www.nuget.org/packages/Microsoft.Bcl.AsyncInterfaces/10.0.3",
+    "nuget_paths": [
+      "lib/net462/Microsoft.Bcl.AsyncInterfaces.dll"
+    ],
+    "license": "MIT",
+    "source": "https://github.com/dotnet/dotnet/tree/c2435c3e0f46de784341ac3ed62863ce77e117b4",
+    "notices": [
+      "Microsoft/dotnet-MIT.txt",
+      "Microsoft/10.0.3-THIRD-PARTY-NOTICES.TXT"
+    ]
+  },
+  {
+    "file": "Microsoft.Bcl.HashCode.dll",
+    "version": "6.0.0",
+    "sha256": "3a4e851ee5fc0f6182aa5a3d65dc56fcd6979b65334b5c3b92fbdc791457c0ab",
+    "copyright": "© Microsoft Corporation. All rights reserved.",
+    "package": "https://www.nuget.org/packages/Microsoft.Bcl.HashCode/6.0.0",
+    "nuget_paths": [
+      "lib/net462/Microsoft.Bcl.HashCode.dll"
+    ],
+    "license": "MIT",
+    "source": "https://github.com/dotnet/maintenance-packages/tree/d0c2a5a83211e271826172a6b0510c25a52dbd53",
+    "notices": [
+      "Microsoft.txt"
+    ]
+  },
+  {
+    "file": "RAMSPDToolkit-NDD.dll",
+    "version": "1.4.2",
+    "sha256": "b6882354c7c8ec186617e421507743dbfae09c5c1fc24cef76a1d0c0c26651de",
+    "copyright": "Florian K.",
+    "license": "MPL-2.0",
+    "source": "https://github.com/Blacktempel/RAMSPDToolkit/tree/3b47b960e0830fef344624ad5e389675d5f0a1ce",
+    "notices": [
+      "Toolkit-MPL-2.0.txt"
+    ]
+  },
+  {
+    "file": "System.Buffers.dll",
+    "version": "4.6.1",
+    "sha256": "2d78d770c9cb997199154ae8c018b9f1d1efbc86729f7264dde6dbad2a12cac3",
+    "copyright": "© Microsoft Corporation. All rights reserved.",
+    "package": "https://www.nuget.org/packages/System.Buffers/4.6.1",
+    "nuget_paths": [
+      "lib/net462/System.Buffers.dll"
+    ],
+    "license": "MIT",
+    "source": "https://github.com/dotnet/maintenance-packages/tree/6b84308c9ad012f53240d72c1d716d7e42546483",
+    "notices": [
+      "Microsoft.txt"
+    ]
+  },
+  {
+    "file": "System.CodeDom.dll",
+    "version": "10.0.3",
+    "sha256": "e9bca8ecab5f02df389ee4b306c32a93d7822b524a6eca90e449e13d4b4283a3",
+    "copyright": "© Microsoft Corporation. All rights reserved.",
+    "package": "https://www.nuget.org/packages/System.CodeDom/10.0.3",
+    "nuget_paths": [
+      "lib/net462/System.CodeDom.dll"
+    ],
+    "license": "MIT",
+    "source": "https://github.com/dotnet/dotnet/tree/c2435c3e0f46de784341ac3ed62863ce77e117b4",
+    "notices": [
+      "Microsoft/dotnet-MIT.txt",
+      "Microsoft/10.0.3-THIRD-PARTY-NOTICES.TXT"
+    ]
+  },
+  {
+    "file": "System.Collections.Immutable.dll",
+    "version": "10.0.3",
+    "sha256": "8c0f09a8b1fd730da3f3d2c4c831cdd76e3fca6bc588523d8f7eacf16d5a24e9",
+    "copyright": "© Microsoft Corporation. All rights reserved.",
+    "package": "https://www.nuget.org/packages/System.Collections.Immutable/10.0.3",
+    "nuget_paths": [
+      "lib/net462/System.Collections.Immutable.dll"
+    ],
+    "license": "MIT",
+    "source": "https://github.com/dotnet/dotnet/tree/c2435c3e0f46de784341ac3ed62863ce77e117b4",
+    "notices": [
+      "Microsoft/dotnet-MIT.txt",
+      "Microsoft/10.0.3-THIRD-PARTY-NOTICES.TXT"
+    ]
+  },
+  {
+    "file": "System.Formats.Nrbf.dll",
+    "version": "10.0.3",
+    "sha256": "27514fbffb0776c37ede88ec371310844f7bec55a017627aad60180f268769e4",
+    "copyright": "© Microsoft Corporation. All rights reserved.",
+    "package": "https://www.nuget.org/packages/System.Formats.Nrbf/10.0.3",
+    "nuget_paths": [
+      "lib/net462/System.Formats.Nrbf.dll"
+    ],
+    "license": "MIT",
+    "source": "https://github.com/dotnet/dotnet/tree/c2435c3e0f46de784341ac3ed62863ce77e117b4",
+    "notices": [
+      "Microsoft/dotnet-MIT.txt",
+      "Microsoft/10.0.3-THIRD-PARTY-NOTICES.TXT"
+    ]
+  },
+  {
+    "file": "System.IO.Pipelines.dll",
+    "version": "10.0.3",
+    "sha256": "52a813c62932462d8f070f001acd1f264c0766a11a78c6d3c4f81ee3b1d67223",
+    "copyright": "© Microsoft Corporation. All rights reserved.",
+    "package": "https://www.nuget.org/packages/System.IO.Pipelines/10.0.3",
+    "nuget_paths": [
+      "lib/net462/System.IO.Pipelines.dll"
+    ],
+    "license": "MIT",
+    "source": "https://github.com/dotnet/dotnet/tree/c2435c3e0f46de784341ac3ed62863ce77e117b4",
+    "notices": [
+      "Microsoft/dotnet-MIT.txt",
+      "Microsoft/10.0.3-THIRD-PARTY-NOTICES.TXT"
+    ]
+  },
+  {
+    "file": "System.Memory.dll",
+    "version": "4.6.3",
+    "sha256": "d5e8e4866f9cfa66f7765660f84b210198893e55335487afe5ebda342c0e913d",
+    "copyright": "© Microsoft Corporation. All rights reserved.",
+    "package": "https://www.nuget.org/packages/System.Memory/4.6.3",
+    "nuget_paths": [
+      "lib/net462/System.Memory.dll"
+    ],
+    "license": "MIT",
+    "source": "https://github.com/dotnet/maintenance-packages/tree/f62ca0009b038cab4725a720f386623a969d73ad",
+    "notices": [
+      "Microsoft.txt"
+    ]
+  },
+  {
+    "file": "System.Numerics.Vectors.dll",
+    "version": "4.6.1",
+    "sha256": "20c2fa81b8c70d651099d762954f285fd4f942e63b2d7217c145dab8d4b2f4c9",
+    "copyright": "© Microsoft Corporation. All rights reserved.",
+    "package": "https://www.nuget.org/packages/System.Numerics.Vectors/4.6.1",
+    "nuget_paths": [
+      "lib/net462/System.Numerics.Vectors.dll"
+    ],
+    "license": "MIT",
+    "source": "https://github.com/dotnet/maintenance-packages/tree/6b84308c9ad012f53240d72c1d716d7e42546483",
+    "notices": [
+      "Microsoft.txt"
+    ]
+  },
+  {
+    "file": "System.Reflection.Metadata.dll",
+    "version": "10.0.3",
+    "sha256": "6c1fe5d140f0f21fac0eea7b1d3e3bc2526c0027e857bcf5227af722a9b32a0d",
+    "copyright": "© Microsoft Corporation. All rights reserved.",
+    "package": "https://www.nuget.org/packages/System.Reflection.Metadata/10.0.3",
+    "nuget_paths": [
+      "lib/net462/System.Reflection.Metadata.dll"
+    ],
+    "license": "MIT",
+    "source": "https://github.com/dotnet/dotnet/tree/c2435c3e0f46de784341ac3ed62863ce77e117b4",
+    "notices": [
+      "Microsoft/dotnet-MIT.txt",
+      "Microsoft/10.0.3-THIRD-PARTY-NOTICES.TXT"
+    ]
+  },
+  {
+    "file": "System.Resources.Extensions.dll",
+    "version": "10.0.3",
+    "sha256": "c3748f17d2f5209cc795a88ad4946c12c3f6ef73b3015dc92c43f932a342b17c",
+    "copyright": "© Microsoft Corporation. All rights reserved.",
+    "package": "https://www.nuget.org/packages/System.Resources.Extensions/10.0.3",
+    "nuget_paths": [
+      "lib/net462/System.Resources.Extensions.dll"
+    ],
+    "license": "MIT",
+    "source": "https://github.com/dotnet/dotnet/tree/c2435c3e0f46de784341ac3ed62863ce77e117b4",
+    "notices": [
+      "Microsoft/dotnet-MIT.txt",
+      "Microsoft/10.0.3-THIRD-PARTY-NOTICES.TXT"
+    ]
+  },
+  {
+    "file": "System.Runtime.CompilerServices.Unsafe.dll",
+    "version": "6.1.2",
+    "sha256": "08cbd7278b66f1e68425a82d4b97181a4130d93e3dd91831407aba7212ccdacf",
+    "copyright": "© Microsoft Corporation. All rights reserved.",
+    "package": "https://www.nuget.org/packages/System.Runtime.CompilerServices.Unsafe/6.1.2",
+    "nuget_paths": [
+      "lib/net462/System.Runtime.CompilerServices.Unsafe.dll"
+    ],
+    "license": "MIT",
+    "source": "https://github.com/dotnet/maintenance-packages/tree/f62ca0009b038cab4725a720f386623a969d73ad",
+    "notices": [
+      "Microsoft.txt"
+    ]
+  },
+  {
+    "file": "System.Security.AccessControl.dll",
+    "version": "6.0.0",
+    "sha256": "ff14c5f628b9a6798d173aefbba0a43d61e66f715108e2576ac0d3dfab9071d0",
+    "copyright": "© Microsoft Corporation. All rights reserved.",
+    "package": "https://www.nuget.org/packages/System.Security.AccessControl/6.0.0",
+    "nuget_paths": [
+      "runtimes/win/lib/net461/System.Security.AccessControl.dll",
+      "lib/net461/System.Security.AccessControl.dll"
+    ],
+    "license": "MIT",
+    "source": "https://github.com/dotnet/runtime/tree/4822e3c3aa77eb82b2fb33c9321f923cf11ddde6",
+    "notices": [
+      "Microsoft.txt",
+      "Microsoft/6.0.0-LICENSE.TXT",
+      "Microsoft/6.0.0-THIRD-PARTY-NOTICES.TXT"
+    ]
+  },
+  {
+    "file": "System.Security.Principal.Windows.dll",
+    "version": "5.0.0",
+    "sha256": "b4d8e15adc235d0e858e39b5133e5d00a4baa8c94f4f39e3b5e791b0f9c0c806",
+    "copyright": "© Microsoft Corporation. All rights reserved.",
+    "package": "https://www.nuget.org/packages/System.Security.Principal.Windows/5.0.0",
+    "nuget_paths": [
+      "lib/net461/System.Security.Principal.Windows.dll",
+      "runtimes/win/lib/net461/System.Security.Principal.Windows.dll"
+    ],
+    "license": "MIT",
+    "source": "https://github.com/dotnet/runtime/tree/cf258a14b70ad9069470a108f13765e0e5988f51",
+    "notices": [
+      "Microsoft.txt",
+      "Microsoft/5.0.0-LICENSE.TXT",
+      "Microsoft/5.0.0-THIRD-PARTY-NOTICES.TXT"
+    ]
+  },
+  {
+    "file": "System.Text.Encodings.Web.dll",
+    "version": "10.0.3",
+    "sha256": "43e6dfb4aa333848be5066dcb3d490afc417d0f896aada2f17b5db5fcbb819fc",
+    "copyright": "© Microsoft Corporation. All rights reserved.",
+    "package": "https://www.nuget.org/packages/System.Text.Encodings.Web/10.0.3",
+    "nuget_paths": [
+      "lib/net462/System.Text.Encodings.Web.dll"
+    ],
+    "license": "MIT",
+    "source": "https://github.com/dotnet/dotnet/tree/c2435c3e0f46de784341ac3ed62863ce77e117b4",
+    "notices": [
+      "Microsoft/dotnet-MIT.txt",
+      "Microsoft/10.0.3-THIRD-PARTY-NOTICES.TXT"
+    ]
+  },
+  {
+    "file": "System.Text.Json.dll",
+    "version": "10.0.3",
+    "sha256": "7a7f2e0b942782739551b37546efc842f53c7fce3a8f0f56ad45a5cf78e2c214",
+    "copyright": "© Microsoft Corporation. All rights reserved.",
+    "package": "https://www.nuget.org/packages/System.Text.Json/10.0.3",
+    "nuget_paths": [
+      "lib/net462/System.Text.Json.dll"
+    ],
+    "license": "MIT",
+    "source": "https://github.com/dotnet/dotnet/tree/c2435c3e0f46de784341ac3ed62863ce77e117b4",
+    "notices": [
+      "Microsoft/dotnet-MIT.txt",
+      "Microsoft/10.0.3-THIRD-PARTY-NOTICES.TXT"
+    ]
+  },
+  {
+    "file": "System.Threading.AccessControl.dll",
+    "version": "10.0.3",
+    "sha256": "5e3a3902f04f840c0fc1f9c2f249f804f6cfdf7901b2e06778bc2a4603ae4694",
+    "copyright": "© Microsoft Corporation. All rights reserved.",
+    "package": "https://www.nuget.org/packages/System.Threading.AccessControl/10.0.3",
+    "nuget_paths": [
+      "lib/net462/System.Threading.AccessControl.dll"
+    ],
+    "license": "MIT",
+    "source": "https://github.com/dotnet/dotnet/tree/c2435c3e0f46de784341ac3ed62863ce77e117b4",
+    "notices": [
+      "Microsoft/dotnet-MIT.txt",
+      "Microsoft/10.0.3-THIRD-PARTY-NOTICES.TXT"
+    ]
+  },
+  {
+    "file": "System.Threading.Tasks.Extensions.dll",
+    "version": "4.6.3",
+    "sha256": "af4e13ef418fd89b432de20cd1dfb7fa10a7179c8dd049c9856316e50c5949ca",
+    "copyright": "© Microsoft Corporation. All rights reserved.",
+    "package": "https://www.nuget.org/packages/System.Threading.Tasks.Extensions/4.6.3",
+    "nuget_paths": [
+      "lib/net462/System.Threading.Tasks.Extensions.dll"
+    ],
+    "license": "MIT",
+    "source": "https://github.com/dotnet/maintenance-packages/tree/f62ca0009b038cab4725a720f386623a969d73ad",
+    "notices": [
+      "Microsoft.txt"
+    ]
+  }
+]

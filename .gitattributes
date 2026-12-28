@@ -1,0 +1,26 @@
+* text=auto
+.gitattributes text eol=lf
+.gitignore text eol=lf
+Cargo.lock text eol=lf
+*.py text eol=lf
+*.rs text eol=lf
+*.cs text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.cmd text eol=crlf
+README.txt -text
+LICENSE text eol=lf
+THIRD_PARTY_NOTICES.md text eol=lf
+*.ttf binary
+*.dll binary
+*.ico binary
+*.res binary
+*.png binary
+*.zip binary
+# The vendored hashes and upstream notices are byte-sensitive.
+vendor/** -text linguist-vendored
+bridge/lib/** -text linguist-vendored
+assets/** -text
+licenses/** -text linguist-vendored
+bridge/fixture.txt -text
+bridge/Probe.exe.config -text

@@ -1,0 +1,51 @@
+[package]
+name = "Thermo"
+version = "1.0.1"
+edition = "2021"
+authors = ["Sergey (sergey-xo)"]
+license = "MIT"
+readme = "README.md"
+description = "Windows desktop widget for CPU, GPU, motherboard and drive temperatures"
+publish = false
+
+# The app manifest requests elevation. Keep the test harness unprivileged.
+[lib]
+name = "thermo_app"
+doctest = false
+
+[[bin]]
+name = "Thermo"
+path = "src/main.rs"
+test = false
+bench = false
+
+[dependencies]
+tiny-skia = { version = "0.11.4", default-features = false, features = ["std","simd","png-format"] }
+fontdue = { version = "0.9.3", default-features = false, features = ["std","simd"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = [
+ "Win32_Foundation", "Win32_Graphics_Gdi", "Win32_System_LibraryLoader",
+ "Win32_UI_WindowsAndMessaging", "Win32_UI_HiDpi", "Win32_UI_Shell",
+ "Win32_UI_Input_KeyboardAndMouse", "Win32_System_Threading", "Win32_Security",
+ "Win32_System_SystemInformation", "Win32_Storage_FileSystem",
+ "Win32_System_Memory", "Win32_System_DataExchange", "Win32_System_Ole",
+ "Win32_System_Registry"
+] }
+
+windows-core = "=0.58.0"
+windows = { version = "=0.58.0", features = [
+ "implement", "Graphics_Effects", "Win32_System_WinRT_Graphics_Direct2D",
+ "Win32_Graphics_Direct2D",
+ "Foundation_Numerics", "System", "UI_Composition_Desktop", "UI_ViewManagement",
+ "Win32_System_WinRT_Composition", "Win32_Graphics_Dwm"
+] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true
+codegen-units = 1
+panic = "abort"

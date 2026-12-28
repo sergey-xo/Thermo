@@ -1,0 +1,90 @@
+Thermo 1.0.1 | Third-party software and source availability
+
+Thermo's own code is distributed under the MIT license. The separate
+licenses below continue to apply to third-party material. Keep this folder
+with the application. See also THIRD_PARTY_NOTICES.md beside LICENSE.
+
+SENSOR LIBRARIES
+
+The 23 DLLs in bridge/lib/ (sensors/ in a portable build) are unmodified
+files from the .NET Framework release archive of LibreHardwareMonitor 0.9.6.
+https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/releases/download/v0.9.6/LibreHardwareMonitor.zip
+SHA-256 086d9f1b5a99e643edc2cfaaac16051685b551e4c5ac0b32a57c58c0e529c001
+
+dotnet.json lists each binary with its product version, SHA-256, license,
+source or package URL, and applicable notice paths relative to this folder.
+The upstream archive also contains files not shipped with Thermo.
+
+MPL 2.0 SOURCE CODE NOTICE
+
+The following library source is available under the Mozilla Public License,
+version 2.0. The links below identify the source revisions for the distributed
+DLLs. The license text is in MPL-2.0.txt. Compatible DLLs may be substituted.
+No term of the Thermo license limits your rights to these sources.
+
+LibreHardwareMonitorLib 0.9.6, Copyright (C) LibreHardwareMonitor and Contributors.
+Partial Copyright (C) Michael Möller and Contributors.
+https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/tree/3d331e3370efb858411f19511373eff65a218701
+Local copy of the library project, resources and build props in
+sources/LibreHardwareMonitorLib-0.9.6.zip. The separate upstream application
+and its driver installer are not part of this source selection.
+THIRD-PARTY-NOTICES.txt is the original notice from LibreHardwareMonitor
+and also mentions Aga.Controls, which Thermo does not distribute as a DLL.
+
+DiskInfoToolkit 1.1.2, Copyright (c) 2025 Florian K.
+https://github.com/Blacktempel/DiskInfoToolkit/tree/25319eae5781e75bcf141e844ceab2afe94d40ea
+Its CrystalDiskInfo attribution and MIT license are in DiskInfoToolkit-NOTICES.txt.
+The PCI and USB database notices are in Device-IDs.txt.
+
+RAMSPDToolkit-NDD 1.4.2, Copyright (c) 2025 Florian K.
+https://github.com/Blacktempel/RAMSPDToolkit/tree/3b47b960e0830fef344624ad5e389675d5f0a1ce
+The Release_NDD variant is used. See Toolkit-MPL-2.0.txt for both toolkits.
+
+BlackSharp.Core 1.0.7, Copyright (c) 2025 Florian K.
+https://github.com/Blacktempel/BlackSharp/tree/c70b735c6cec123ee8a046ac4a0bc6c606f52cf0
+See BlackSharp-LICENSE.txt.
+
+PAWNIO MODULES
+
+The embedded PawnIO.Modules binaries match upstream release 0.2.2.
+See PawnIO.Modules.txt, LGPL-2.1.txt and sources/PawnIO.Modules-0.2.2.zip
+for the module list, original sources, headers, build details and terms.
+The separately installed PawnIO driver is not included. https://pawnio.eu/
+
+OTHER ASSEMBLIES
+
+HidSharp 2.6.4, Copyright 2010-2025 James F. Bellinger, Apache-2.0.
+https://www.nuget.org/packages/HidSharp/2.6.4
+See HidSharp.txt including the full license.
+Microsoft.Bcl.* and System.* assemblies, MIT, .NET Foundation and Contributors.
+See Microsoft.txt and the additional original license and notice files
+under Microsoft/. See dotnet.json for the package-to-notice mapping.
+
+INTER
+
+The application embeds two static subsets of Inter, weights 500 and 640
+(optical size 16), derived from the variable font. Both remain under OFL 1.1.
+Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter).
+The font name tables report Version 4.001, git-66647c0bb.
+https://github.com/rsms/inter/blob/66647c0bb/LICENSE.txt
+Inter-OFL-2016.txt reproduces the upstream notice. OFL.txt retains the
+2020 Google Fonts distribution notice for the same project.
+The TTF files and the application resources are listed in resources.sha256.
+
+RUST
+
+Rust-dependencies.txt contains the license and notice files of all 50 crates
+in Cargo.lock, including target-specific dependencies and nested notices.
+The original sources and license files are in vendor/ in the source package.
+See rust.json for versions, crate URLs, license expressions and SHA-256 sums.
+Additional source attributions include the Android Open Source Project,
+Google and Yevhenii Reizner for tiny-skia, the xi-editor Authors and
+Jorge Aparicio for code in fontdue, Alexander Huszagh for lexical code
+in serde_json, and The Rust Project Developers for Rust-derived portions.
+The Unicode data license in unicode-ident applies in addition to the chosen
+code license. The original source headers and per-crate alternatives remain.
+
+Rust 1.90.0 standard library reference notices and license texts are under
+Rust/. See https://github.com/rust-lang/rust/tree/1.90.0/library
+Build tools and Windows system libraries are not bundled. Distributors
+using a different toolchain should match these notices to the actual build.

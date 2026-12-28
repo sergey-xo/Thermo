@@ -1,0 +1,40 @@
+# Cargo, local packages and compiler output
+/target/
+/dist/
+/build/
+/release/
+/*.pdb
+/*.exe
+/*.dll
+/bridge/*.exe
+/bridge/*.pdb
+/*.zip
+# Keep the offline dependencies under vendor/ and bridge/lib/ tracked.
+# Local widget state and reports
+/settings*.json
+/settings*.tmp
+/*.log
+/startup-error.txt
+/blur-status.txt
+/temperatures.txt
+/demo.txt
+# Headless previews from cargo run
+/widget.png
+/compact.png
+/icon.png
+/panel.png
+# Developer machine
+/.idea/
+/.vscode/
+/.vs/
+/.env
+/.env.*
+/*.user
+/*.iml
+/*.pfx
+/*.p12
+/*.key
+/*.pem
+/Thumbs.db
+/.DS_Store
+/tools/__pycache__/
