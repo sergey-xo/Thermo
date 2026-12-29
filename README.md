@@ -3,6 +3,7 @@
 [![Download](https://img.shields.io/badge/Скачать-Windows_10%2F11_x64-2ea44f?style=for-the-badge&logo=github)](https://github.com/sergey-xo/Thermo/releases/latest)
 [![Release](https://img.shields.io/github/v/release/sergey-xo/Thermo?style=for-the-badge)](https://github.com/sergey-xo/Thermo/releases)
 [![License](https://img.shields.io/github/license/sergey-xo/Thermo?style=for-the-badge)](https://github.com/sergey-xo/Thermo/blob/main/LICENSE)
+[![Windows CI](https://img.shields.io/github/actions/workflow/status/sergey-xo/Thermo/ci.yml?branch=main&style=for-the-badge&label=Windows%20CI)](https://github.com/sergey-xo/Thermo/actions/workflows/ci.yml)
 
 Виджет для Windows 10 и 11 x64. Показывает температуру процессора, видеокарт, материнской платы и физических дисков. Для каждого устройства можно выбрать датчик и настроить, при какой температуре кольцо станет жёлтым или красным.
 
